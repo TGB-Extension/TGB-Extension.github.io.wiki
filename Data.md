@@ -32,7 +32,7 @@
 ### Imagined uses:
 - Simpler and faster saving systems for games than the ones using cloud. (Notice that this approach is not account-bound, but computer-bound).
 
-### Trivia:
+> ### Trivia:
 - The cookie blocks don't actually use cookies, they use localStorage.
 - As per the above, there is a limit of 10MB that must be respected, if you try to surpass it your changes won't be saved. Unfortunately, the amount of data being used is calculated by summing up the cookies from all the projects that are using it, this means that a spammy project can cause side effects for a user even in other projects.
 
