@@ -1,4 +1,4 @@
->                             **This page documents the blocks in the `Color` category.**
+>                               **This page documents the blocks in the `Color` category.**
 ***
 
  
