@@ -1,5 +1,4 @@
->    
-                               **This page documents the blocks in the `Date` category.**
+>                               **This page documents the blocks in the `Date` category.**
 ***
 
  
